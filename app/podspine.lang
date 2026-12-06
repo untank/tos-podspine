@@ -1,0 +1,207 @@
+[zh-cn]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine 是自托管的有声书转 Podcast RSS 服务。它扫描有声书目录，把每本书的章节拆成按顺序排列的 Podcast 单集，并为每本书生成独立的 RSS 订阅地址。支持章节顺序自检、封面、MP3 文件夹、章节 sidecar、私有 capability URL，以及带二维码的一键订阅页。无账号体系，不做转码，原文件直接流式播放。数据保存在应用数据目录的 SQLite 索引中。"
+release_note = "首个版本：基于上游 Podspine 1.9.0 的 linux-amd64/arm64 静态二进制，以非 root 系统用户运行。支持有声书库扫描、章节 RSS、订阅页/二维码和 SQLite 索引；数据保存在 @apps/podspine/data，媒体库默认 @apps/podspine/library。"
+important = "需要 TOS 7.1 和系统 ffmpeg/ffprobe（TOS 已预装）。媒体库默认在 @apps/podspine/library，请把有声书放入或软链到该目录；数据与 SQLite 索引在 @apps/podspine/data。服务端口 18094，界面无登录，feed 使用 capability URL；暴露公网前请配置带 TLS 的反向代理。首次扫描大曲库可能需要几分钟。"
+
+[zh-hk]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine 是自託管的聲音書轉 Podcast RSS 服務。它掃描聲音書目錄，把每本書的章節拆成按順序排列的 Podcast 單集，並為每本書產生獨立的 RSS 訂閱網址。支援章節順序自檢、封面、MP3 資料夾、章節 sidecar、私有 capability URL，以及帶 QR Code 的一鍵訂閱頁。無帳號體系，不做轉碼，原始檔案直接串流播放。資料儲存在應用資料目錄的 SQLite 索引中。"
+release_note = "首個版本：基於上游 Podspine 1.9.0 的 linux-amd64/arm64 靜態二進位，以非 root 系統使用者執行。支援聲音書庫掃描、章節 RSS、訂閱頁/QR Code 和 SQLite 索引；資料儲存在 @apps/podspine/data，媒體庫預設 @apps/podspine/library。"
+important = "需要 TOS 7.1 和系統 ffmpeg/ffprobe（TOS 已預裝）。媒體庫預設在 @apps/podspine/library，請把聲音書放入或軟連結到該目錄；資料與 SQLite 索引在 @apps/podspine/data。服務連接埠 18094，介面無登入，feed 使用 capability URL；暴露公網前請設定帶 TLS 的反向代理。首次掃描大曲庫可能需要幾分鐘。"
+
+[en-us]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[ko-kr]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[ja-jp]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[de-de]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[fr-fr]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[it-it]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[es-es]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[hu-hu]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[pl-pl]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[tr-tr]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[ru-ru]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[pt-pt]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[cs-cz]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[da-dk]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[nl-nl]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[nb-no]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[sv-se]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[el-gr]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[ro-ro]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[th-th]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[vi-vn]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[id-id]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[ar-sa]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."
+
+[he-il]
+name = "Podspine"
+auth = "Lesmor"
+version = "1.9.0+2"
+descript = "Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an audiobook library, turns each book's chapters into ordered podcast episodes, and publishes a separate RSS feed per book. It supports chapter ordering checks, cover art, MP3 folders, chapter sidecars, private capability-URL feeds, and a one-tap subscribe page with per-app deep links and QR codes. There are no accounts and no re-encoding. Original files are streamed in place. Data is kept in a SQLite index in the application data directory."
+release_note = "First release: upstream Podspine 1.9.0 static binaries for linux-amd64/arm64, running as a non-root system user. Audiobook library scanning, chapter RSS, subscribe page/QR codes and a SQLite index. Data lives in @apps/podspine/data. The media library defaults to @apps/podspine/library."
+important = "Requires TOS 7.1 and system ffmpeg/ffprobe (preinstalled on TOS). The media library defaults to @apps/podspine/library. Put audiobooks there or symlink an existing folder. Data and the SQLite index live in @apps/podspine/data. The service listens on port 18094, has no login, and feeds use capability URLs. Use a TLS reverse proxy before exposing it online. The first scan of a large library can take several minutes."

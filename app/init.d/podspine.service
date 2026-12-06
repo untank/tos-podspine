@@ -1,0 +1,42 @@
+[Unit]
+Description=Podspine audiobook-to-podcast RSS server
+After=network.target
+StartLimitBurst=5
+StartLimitIntervalSec=60
+
+[Service]
+Type=simple
+User=podspine
+Group=podspine
+WorkingDirectory=/usr/local/podspine
+ExecStartPre=+/bin/mkdir -p /usr/local/podspine/data /usr/local/podspine/library /usr/local/podspine/logs
+ExecStartPre=+/bin/chown -R podspine:podspine /usr/local/podspine/data /usr/local/podspine/library /usr/local/podspine/logs
+ExecStart=/usr/local/podspine/start.sh
+Environment=HOME=/usr/local/podspine
+Environment=PODSPINE_DATA_DIR=/usr/local/podspine/data
+Environment=PODSPINE_LIBRARY=/usr/local/podspine/library
+Environment=PODSPINE_BIND=0.0.0.0:18094
+EnvironmentFile=-/usr/local/podspine/podspine.env
+TimeoutStartSec=60
+TimeoutStopSec=15
+Restart=on-failure
+RestartSec=5
+
+# Security hardening
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictRealtime=true
+LockPersonality=true
+RestrictSUIDSGID=true
+RemoveIPC=true
+SystemCallArchitectures=native
+ReadWritePaths=/usr/local/podspine/data /usr/local/podspine/library /usr/local/podspine/logs
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target
