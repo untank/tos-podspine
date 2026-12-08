@@ -26,8 +26,8 @@ unit and `start.sh`).
 
 | Architecture | File | SHA-256 |
 |---|---|---|
-| x86_64 | `podspine_x86_64.deb` | `ce55d9a5e88664b3ef5f708e3cf120ff82fbb62cbd0a5b6245985f7e2178b5b6` |
-| aarch64 | `podspine_aarch64.deb` | `552228d0483ea52a99e9358d80c5b41552afbf8fc893133ae85dbe5530e6fdc8` |
+| x86_64 | `podspine_x86_64.deb` | `2b36fab8bafca3710a7152af6f4097ac5353a001a725b4f281d2fe0de356983a` |
+| aarch64 | `podspine_aarch64.deb` | `58523733e34b0a419a8ed5dbd7fb4e023cb377b37945034b39b474941d50af26` |
 
 A `SHA256SUMS` file is published with the release assets.
 

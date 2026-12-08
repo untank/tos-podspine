@@ -183,6 +183,8 @@ else:
     if b'\r\n' in raw:
         err('app.lang: CRLF is not allowed')
     text = raw.decode('utf-8', errors='replace')
+    if ';' in text:
+        err('app.lang: half-width semicolon is not allowed (the catalogue treats it as a comment)')
     cp = configparser.ConfigParser(interpolation=None, strict=False)
     try:
         cp.read_string(text)
