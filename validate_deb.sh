@@ -99,8 +99,8 @@ if not re.fullmatch(r'[A-Za-z0-9_.-]+', str(cfg.get('user', ''))):
 group = str(cfg.get('group', '')).strip()
 if group and not re.fullmatch(r'[A-Za-z0-9_.-]+', group):
     err('config.ini: group contains invalid characters')
-if not re.fullmatch(r'\d+(\.\d+){0,2}([+~][0-9A-Za-z.+~-]*)?', str(cfg.get('version', ''))):
-    err('config.ini: version must be 1-3 numeric segments with optional +/~ suffix (e.g. 1.2.3)')
+if not re.fullmatch(r'\d+(\.\d+){0,3}', str(cfg.get('version', ''))):
+    err('config.ini: version must be 1-4 numeric dot-separated segments without + (e.g. 1.9.0.3)')
 if not re.fullmatch(r'[a-z0-9][a-z0-9+.-]+', str(cfg.get('package', ''))):
     err('config.ini: package is not a valid Debian package name')
 

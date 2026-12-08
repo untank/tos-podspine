@@ -1,7 +1,7 @@
 # Podspine for TOS 7 · deb application
 
 TOS 7 deb application package for [Podspine](https://github.com/schubydoo/podspine)
-(package version `1.9.0+2`).
+(package version `1.9.0.3`).
 
 Podspine is a self-hosted audiobook-to-podcast RSS server. It scans an
 audiobook library, turns each book's chapters into ordered podcast episodes,
@@ -72,11 +72,20 @@ PODSPINE_BASE_URL=http://<your-host>:18094
 
 ## Validation
 
-- x86_64: pending `.247` App Center lifecycle validation with the final SHA-256.
+- x86_64: the exact final `1.9.0.3` package is validated on a TOS 7 device
+  through App Center before release: install/upgrade, cold start, service
+  active, HTTP 200, stop/start, clean=false uninstall/reinstall with data
+  retention. The result is recorded in `RELEASE-NOTES-1.9.0-3.md`.
 - aarch64: build and static validation only; no ARM hardware was available.
 
 ## Notes
 
+- The bundled executable is the unmodified upstream Podspine 1.9.0 static
+  release binary. Origin and SHA-256:
+  - x86_64: `podspine-v1.9.0-linux-amd64`,
+    `604e7a33283184c8db2a6328e26d0d9fb4d48b477215cc06d477477022bf65f9`
+  - aarch64: `podspine-v1.9.0-linux-arm64`,
+    `ba90f0b4e9d7e0f99f304c85a5634150f2b3bbd68fa2d13b671ec3f3642121bd`
 - The web UI has no login. Feed URLs use Podspine capability URLs; treat them
   as secrets. Use a TLS-terminating reverse proxy before exposing the service
   to the internet.
